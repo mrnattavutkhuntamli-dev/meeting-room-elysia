@@ -15,7 +15,7 @@ export const ROLE_HIERARCHY: Record<Role, number> = {
     [ROLES.SUPER_ADMIN]: 3
 }
 
-export interface User {
+export interface AuthUser  {
     userId: number
     email: string
     role: Role
